@@ -1,0 +1,5 @@
+* User List/Add/Edit/Details (Details contains Docs, things authored, things that they were a recipient to)
+* Ingredient Type List/Add/Edit/Details (Details contains Ingredients listed with batch code & supplier)
+* Product Type List/Add/Edit/Details (Details contains Products listed with details tbd)
+* Packaging Type List/Add/Edit/Details (Details contains Packaging with Size, Batch Number)
+* SalsaSheets List/Add/Edit/Details (Details contains tbd, Adding brings up modal to choose type, then to the actual form)
