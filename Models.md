@@ -29,18 +29,12 @@
  * * Cap
  * * Breakdown
 
-### Container Type
+### Packaging Type
+ * Name
  * Size
 
-### Container
+### Packaging
  * Container Type
- * Batch Number
-
-### Cap Type
- * Name
-
-### Cap
- * Cap Type
  * Batch Number
 
 ### Ingredient Type
